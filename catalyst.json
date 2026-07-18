@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "targets": [
+      "ksp_crime_intelligence_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "ksp-crime-intelligence",
+    "plugin": "zcatalyst-cli-plugin-react"
+  }
+}
